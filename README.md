@@ -1,0 +1,2 @@
+# Capston-project-Documentation-Deploying-a-Three-Tier-Bank-App-on-AWS
+Built by Pod 4 (Evergreen), this cloud-native banking platform uses a microservices architecture with a React frontend, Java Spring Boot backend, and Amazon RDS. The stack is containerized via Docker, orchestrated on AWS EKS, managed with Terraform (IaC), and automated via GitHub Actions and ArgoCD for CI/CD environment management.
