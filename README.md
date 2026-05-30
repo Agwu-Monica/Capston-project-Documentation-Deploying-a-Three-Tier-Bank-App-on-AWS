@@ -48,17 +48,5 @@ https://github.com/Pod-4-project/bank-app-monitoring-grafana/blob/main/README.md
 https://github.com/Pod-4-project/Backend-Rep/blob/Main/README.md
 
 
-## Links for cloning Frontend, Backend, and infrastructure:
-
-git clone https://github.com/Pod-4-project/Frontend-Rep/blob/Main/README.md
-
-git clone https://github.com/Pod-4-project/aws-three-tier-terraform-  deploy/blob/Main/README.md
-
-git clone https://github.com/Pod-4-project/kubernetes-manifest/blob/Main/README.md
-
-git clone https://github.com/Pod-4-project/bank-app-monitoring-grafana/blob/main/README.md
-
-git clone https://github.com/Pod-4-project/Backend-Rep/blob/Main/README.md
-
 ## Video Summary:
 https://drive.google.com/drive/folders/1SzUfreEzmBn6ssJpFy0hJhzqJ8S0J2TW?usp=drive_link
